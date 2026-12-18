@@ -41,7 +41,7 @@ Django is ❤️
     <td>BSc in Computer Science</td>
     <td>Ahsanullah University of Science & Technology (AUST)</td>
     <td>Bangladesh</td>
-    <td>2015</td>
+    <td>2016</td>
   </tr>
 </table>
 
