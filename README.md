@@ -6,8 +6,6 @@
 <b>Fun Facts:</b>
 -  One of the top <a href="https://stackoverflow.com/review/first-questions/stats">First Questions</a> & <a href="https://stackoverflow.com/review/first-answers/stats">First Answers</a> reviewers on StackOverflow. 📋
 -  Used to play CoD4, CS:GO, Battlefield3 as a name "Parker". 🎮
--  My undergraduate CGPA was 2.67 out of 4.00. Not Bad!!! 😅
--  Drove through 4 countries in just 4 days, traversing the scenic routes of England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 , France 🇫🇷, Belgium 🇧🇪 , and the Netherlands 🇳🇱.
 
 <p><b>Python | Django | Django REST framework | Wagtail | ReactJs | Data Analysis | GraphQL | PostgreSQL | AWS</b></p>
 Django is ❤️
